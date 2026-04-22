@@ -1,3 +1,5 @@
-1.Git:conceitos básicos
-2.GitHub:repositórios
-3.VS Code:integração com Git
+1-Git é um sistema de controle de versão, usado para gerenciar mudanças em arquivos (principalmente código). Ele permite que várias pessoas trabalhem no mesmo projeto sem conflitos.
+
+2-Os repositórios do GitHub são o coração da plataforma — é onde seu código fica armazenado, versionado e compartilhado com outras pessoas.
+
+3-A integração com o Git significa conectar o Git com outras ferramentas (como editores, plataformas online ou sistemas de automação) para facilitar o desenvolvimento.

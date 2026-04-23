@@ -1,5 +1,7 @@
 1-Git é um sistema de controle de versão, usado para gerenciar mudanças em arquivos (principalmente código). Ele permite que várias pessoas trabalhem no mesmo projeto sem conflitos.
 
+O comando git commit salva o instantâneo (snapshot) das alterações preparadas (staging area) no repositório local, agindo como um ponto de restauração. Use git add <arquivos> para preparar e git commit -m "mensagem" para salvar com um descritivo claro. O commit é local; use git push para enviar ao servidor
+
 2-Os repositórios do GitHub são o coração da plataforma — é onde seu código fica armazenado, versionado e compartilhado com outras pessoas.
 
 3-A integração com o Git significa conectar o Git com outras ferramentas (como editores, plataformas online ou sistemas de automação) para facilitar o desenvolvimento.
